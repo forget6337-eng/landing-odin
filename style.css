@@ -1,0 +1,123 @@
+/* 1. Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 2. Body */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+/* 3. Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 100px;
+  background-color: #1f2937;
+  color: white;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #e5e7eb;
+}
+
+/* 4. Hero section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 100px;
+  background-color: #1f2937;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.hero p {
+  margin: 10px 0;
+  color: #d1d5db;
+}
+
+.hero button {
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+
+.hero img {
+  width: 400px;
+  height: 200px;
+  background-color: gray;
+}
+
+/* 5. Info section */
+.info {
+  text-align: center;
+  padding: 50px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.card {
+  width: 120px;
+  height: 120px;
+  border: 3px solid #3b82f6;
+  border-radius: 10px;
+}
+
+/* 6. Quote section */
+.quote {
+  background-color: #e5e7eb;
+  padding: 60px 100px;
+  font-style: italic;
+}
+
+.quote p {
+  text-align: right;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* 7. Call to action */
+.cta {
+  margin: 60px 100px;
+  padding: 30px;
+  background-color: #3b82f6;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 10px;
+}
+
+.cta button {
+  background-color: transparent;
+  border: 2px solid white;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+
+/* 8. Footer */
+footer {
+  background-color: #1f2937;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
